@@ -1,0 +1,33 @@
+"Actúa como un desarrollador web experto en experiencia de usuario (UX) para hospitalidad. Crea una Single Page Application (SPA) en un solo archivo HTML para un apartamento de alquiler vacacional.
+Contexto del Alojamiento:
+Nombre: Edificio Delventto (Sector Pozos Colorados, Santa Marta, Colombia).
+Ubicación: Torre 1, Apto 1213. A solo 5 minutos del Aeropuerto Simón Bolívar y 200 metros de Playa Cabo Tortuga.
+Detalles del Apto: Baño con ducha, aire acondicionado, TV cable, Internet de alta velocidad, 2 camas dobles y sofá, cocina equipada.
+Amenidades del Edificio: Piscina en el piso 16 con vista panorámica, parque acuático para niños, jacuzzis, gimnasio, zona BBQ, salón de juegos y sauna.
+Requerimientos de la Página:
+Bilingüe: Debe tener un botón flotante para cambiar entre Español e Inglés instantáneamente.
+Interactiva: Usa Tailwind CSS para un diseño móvil moderno, limpio y lujoso (estilo Airbnb Plus).
+Secciones obligatorias:
+Manual de Casa: Instrucciones de uso del apto.
+Guía Turística: Playas cercanas (Cabo Tortuga, Bello Horizonte), Restaurantes (Ouzo, Donde Chucho), y sitios como el Rodadero, Centro Histórico y Parque Tayrona.
+Servicios: Teléfonos de Taxis (Taxicom: 3114232323, Taxis 1A: 4227255), Supermercados cercanos (Carulla, Zazué Plaza).
+Componente QR: Incluye un Código QR generado con la librería 'qrcode.react' o 'QRCode.js' que apunte a la URL de esta misma página, ubicado de forma elegante en el encabezado o un lateral.
+Estética: Usa iconos de Lucide-React o FontAwesome. Colores: Azul marino, blanco y arena para evocar Santa Marta.
+Entrega: Dame el código completo en un solo bloque de código HTML para subirlo directamente a Replit."
+Texto para el Manual de Casa (Instrucciones)
+1. Check-in y Acceso:
+Registro: Es obligatorio registrarse en la recepción de la Torre 1 con documento de identidad. El edificio Delventto tiene protocolos de seguridad estrictos para tu tranquilidad.
+Ingreso al Apto 1213: (Aquí puedes añadir si es con llave física o código de cerradura digital).
+2. Uso del Apartamento:
+Aire Acondicionado: Para un enfriamiento óptimo y ahorro de energía, por favor mantén la puerta del balcón cerrada mientras el aire esté encendido. Apágalo al salir del apto.
+Ducha y Baño: El edificio cuenta con sistema de presión constante. Por favor, no arrojes papel higiénico ni objetos extraños al sanitario para evitar obstrucciones.
+Cocina: Tienes estufa eléctrica y menaje completo. Por favor, asegúrate de dejar los utensilios limpios tras su uso.
+Internet y TV: La red Wi-Fi es de alta velocidad. El TV cuenta con servicio de cable y aplicaciones de streaming (recuerda cerrar tus sesiones antes de irte).
+3. Zonas Comunes del Edificio Delventto:
+Piscina Panorámica (Piso 16): Abierta de 9:00 AM a 8:00 PM. Es el mejor spot para el atardecer. Es obligatorio el uso de vestido de baño adecuado.
+Gimnasio y Jacuzzis: Ubicados en las zonas sociales. Se recomienda reserva previa en recepción si el aforo está alto.
+Ruido: Delventto es un edificio familiar y de descanso. Se prohibe el ruido excesivo o música a alto volumen después de las 10:00 PM.
+4. Recomendaciones de Seguridad y Salida:
+Check-out: La hora de salida es a las 11:00 AM (ajusta según tu preferencia). Por favor, apaga luces y electrodomésticos.
+Basura: Debes llevar las bolsas de basura al cuarto de depósitos ubicado en cada piso cerca de los ascensores.
+use una paleta de colores "Ocean Blue" (#0077b6) y "Sand" (#f4a261) para que la página se sienta como estar en la playa.

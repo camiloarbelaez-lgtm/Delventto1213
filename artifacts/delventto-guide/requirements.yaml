@@ -1,0 +1,12 @@
+packages:
+  "framer-motion": "Smooth page transitions and scroll-reveals for a luxury feel"
+  "qrcode.react": "Generate the dynamic QR code for the current URL"
+
+images:
+  - path: "artifacts/delventto-guide/public/images/delventto-logo.png"
+    description: "Elegant luxury resort logo for 'Edificio Delventto', minimalist line art, deep ocean blue and sand/gold colors, transparent or clean white background"
+    aspect_ratio: "1:1"
+
+notes:
+  - Pure frontend SPA.
+  - Content is hardcoded in translations file for English/Spanish.
