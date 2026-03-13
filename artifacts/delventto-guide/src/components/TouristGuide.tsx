@@ -4,14 +4,15 @@ import { MapPin, Navigation } from 'lucide-react';
 import { useState } from 'react';
 
 export function TouristGuide() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const [activeFilter, setActiveFilter] = useState<string>('all');
 
   const filters = [
-    { id: 'all', label: t.language === 'es' ? 'Todos' : 'All' },
+    { id: 'all', label: language === 'es' ? 'Todos' : 'All' },
     { id: 'beaches', label: t.guide.categories.beaches },
     { id: 'restaurants', label: t.guide.categories.restaurants },
     { id: 'attractions', label: t.guide.categories.attractions },
+    { id: 'cafes', label: t.guide.categories.cafes },
   ];
 
   const filteredPlaces = activeFilter === 'all' 

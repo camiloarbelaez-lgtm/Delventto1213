@@ -25,7 +25,8 @@ export function Services() {
             <div className="w-14 h-14 bg-primary/10 text-primary rounded-2xl flex items-center justify-center mb-6">
               <Phone size={28} />
             </div>
-            <h3 className="text-2xl font-display font-bold mb-6 text-foreground">{t.services.taxis.title}</h3>
+            <h3 className="text-2xl font-display font-bold mb-1 text-foreground">{t.services.taxis.title}</h3>
+            <p className="text-sm text-muted-foreground mb-6">{t.services.taxis.subtitle}</p>
             <div className="space-y-4">
               {t.services.taxis.items.map((taxi, i) => (
                 <div key={i} className="flex justify-between items-center p-4 rounded-xl bg-secondary/50">

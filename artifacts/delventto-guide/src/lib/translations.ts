@@ -10,9 +10,15 @@ export const translations = {
     hero: {
       building: "Edificio Delventto",
       apt: "Torre 1, Apto 1213",
-      location: "Santa Marta, Colombia • Pozos Colorados",
+      floor: "Piso 12 · Pozos Colorados",
+      location: "Santa Marta, Colombia • Sector Pozos Colorados",
       welcome: "Bienvenidos a su hogar frente al mar",
-      qrLabel: "Escanea para compartir esta guía"
+      qrLabel: "Escanea para compartir esta guía",
+      highlights: [
+        "🏊 Piscina piso 16 con vista panorámica",
+        "✈️ 5 min del Aeropuerto",
+        "🏖️ 200m de Playa Cabo Tortuga"
+      ]
     },
     manual: {
       title: "Manual de Casa",
@@ -25,8 +31,9 @@ export const translations = {
           content: [
             "Check-in: 3:00 PM",
             "Check-out: 11:00 AM",
-            "Es obligatorio registrarse en la recepción de la Torre 1 presentando documento de identidad.",
-            "El edificio cuenta con estrictos protocolos de seguridad para su tranquilidad."
+            "Es obligatorio registrarse en la recepción de la Torre 1 con documento de identidad.",
+            "El edificio Delventto cuenta con estrictos protocolos de seguridad para su tranquilidad.",
+            "Al salir: apague luces, electrodomésticos y aire acondicionado."
           ]
         },
         {
@@ -50,12 +57,12 @@ export const translations = {
         },
         {
           id: "ac",
-          icon: "Thermostat",
+          icon: "Wind",
           title: "Aire Acondicionado",
           content: [
             "Mantenga puertas y ventanas completamente CERRADAS mientras el aire acondicionado esté encendido.",
             "La temperatura ideal recomendada es de 24°C.",
-            "Por favor apague todas las unidades al salir del apartamento para conservar energía."
+            "Por favor apague el aire acondicionado al salir del apartamento."
           ]
         },
         {
@@ -65,11 +72,11 @@ export const translations = {
           content: [
             "El agua del grifo NO es potable. Por favor no la beba.",
             "Estrictamente prohibido fumar dentro del apartamento.",
-            "No se permiten fiestas ni música a alto volumen (Horario de silencio después de las 10:00 PM).",
-            "Basura: Cierre bien las bolsas y deposítelas en el 'shut' (depósito) ubicado cerca a los ascensores.",
+            "No se permiten fiestas ni música a alto volumen (silencio después de las 10:00 PM).",
+            "Basura: cierre bien las bolsas y deposítelas en el shut ubicado cerca a los ascensores.",
             "No sentarse en las camas o muebles con ropa mojada.",
             "Uso adecuado de lencería: evite manchar sábanas y toallas con bloqueador solar, bronceadores o tintes de cabello.",
-            "Por favor sacuda la arena de la playa de su ropa y zapatos antes de ingresar.",
+            "Por favor sacuda la arena de la playa antes de ingresar al apartamento.",
             "Después de usar la estufa a gas, asegúrese de que las perillas estén completamente cerradas.",
             "Cualquier daño o pérdida de elementos resultará en cargos adicionales."
           ]
@@ -79,12 +86,12 @@ export const translations = {
           icon: "Waves",
           title: "Zonas Comunes del Edificio",
           content: [
-            "Piscina panorámica en el piso 16 (Abierta de 9:00 AM a 8:00 PM).",
-            "Parque acuático para niños.",
-            "Jacuzzis relajantes.",
-            "Gimnasio completamente equipado.",
-            "Zona de BBQ (requiere reserva previa).",
-            "Salón de juegos y Sauna."
+            "🏊 Piscina panorámica en el Piso 16 (Abierta de 9:00 AM a 8:00 PM) — el mejor atardecer de Pozos Colorados.",
+            "🌊 Parque acuático para niños.",
+            "🛁 Jacuzzis relajantes.",
+            "💪 Gimnasio completamente equipado.",
+            "🔥 Zona de BBQ (requiere reserva previa en recepción).",
+            "🎮 Salón de juegos y Sauna."
           ]
         },
         {
@@ -92,7 +99,8 @@ export const translations = {
           icon: "Droplets",
           title: "Baño y Ducha",
           content: [
-            "Por favor NO arroje papel higiénico, toallas sanitarias u otros objetos extraños en el inodoro para evitar obstrucciones."
+            "El edificio cuenta con sistema de presión constante para una ducha perfecta.",
+            "Por favor NO arroje papel higiénico, toallas sanitarias u objetos extraños en el inodoro para evitar obstrucciones."
           ]
         },
         {
@@ -100,71 +108,99 @@ export const translations = {
           icon: "Utensils",
           title: "Cocina",
           content: [
-            "El apartamento cuenta con estufa y utensilios de cocina completos.",
-            "Por cortesía, le solicitamos dejar limpios los utensilios y la vajilla antes de su salida."
-          ]
-        },
-        {
-          id: "entertainment",
-          icon: "Tv",
-          title: "TV y Entretenimiento",
-          content: [
-            "Disponemos de TV por cable y aplicaciones de streaming en los televisores.",
-            "Recuerde cerrar todas sus sesiones personales (Netflix, Prime, etc.) antes de retirarse."
+            "El apartamento cuenta con estufa a gas y utensilios de cocina completos.",
+            "Después de usar la estufa, asegúrese de que quede completamente apagada para evitar fugas de gas.",
+            "El TV cuenta con servicio de cable y aplicaciones de streaming. Recuerde cerrar sus sesiones antes de retirarse."
           ]
         }
       ]
     },
     guide: {
       title: "Guía Turística",
-      subtitle: "Descubre los mejores lugares alrededor",
+      subtitle: "Descubre los mejores lugares de Santa Marta y alrededores",
       categories: {
         beaches: "Playas",
-        restaurants: "Restaurantes",
-        attractions: "Atracciones"
+        restaurants: "Gastronomía",
+        attractions: "Sitios",
+        cafes: "Cafés"
       },
       places: [
         {
           type: "beaches",
           name: "Playa Cabo Tortuga",
-          desc: "¡A solo 200 metros del apartamento! Una hermosa y tranquila bahía de arena blanca.",
-          distance: "200m",
+          desc: "¡A solo 200 metros del apartamento! Una hermosa bahía privada de arena blanca y aguas cristalinas. El rincón más tranquilo de Pozos Colorados.",
+          distance: "200 m",
           image: "https://images.unsplash.com/photo-1596423735880-5c6fa7cc132a?q=80&w=800&auto=format&fit=crop"
         },
         {
           type: "beaches",
           name: "Bello Horizonte",
-          desc: "Extensa playa ideal para caminatas al atardecer y deportes acuáticos.",
+          desc: "Extensa playa de aguas calmadas, ideal para deportes acuáticos, caminatas al atardecer y restaurantes frente al mar.",
           distance: "2 km",
           image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop"
         },
         {
+          type: "beaches",
+          name: "Bahía Concha – Parque Tayrona",
+          desc: "Bahía de aguas turquesa rodeada de selva tropical dentro del Parque Tayrona. Una de las playas más hermosas de Colombia, perfecta para snorkel.",
+          distance: "45 km",
+          image: "https://images.unsplash.com/photo-1549487920-5cfa2c3f81ff?q=80&w=800&auto=format&fit=crop"
+        },
+        {
+          type: "beaches",
+          name: "Cabo San Juan – Parque Tayrona",
+          desc: "La playa más icónica del Parque Tayrona. Palmeras inclinadas, hamacas y paisajes de postal entre la selva y el Caribe. Imprescindible.",
+          distance: "50 km",
+          image: "https://images.unsplash.com/photo-1598971639058-c94fe7b76dc0?q=80&w=800&auto=format&fit=crop"
+        },
+        {
+          type: "attractions",
+          name: "Parque Nacional Tayrona",
+          desc: "Reserva natural de clase mundial. Selva tropical que se funde con el Caribe. Senderismo, fauna exótica, playas vírgenes y sitios arqueológicos Tayrona. El parque más visitado de Colombia.",
+          distance: "40 km",
+          image: "https://images.unsplash.com/photo-1582294154146-55a2ee21bc11?q=80&w=800&auto=format&fit=crop"
+        },
+        {
+          type: "attractions",
+          name: "Minca – Cascadas y Café",
+          desc: "Pueblo de montaña a 650 m sobre el nivel del mar. Cascadas (Pozo Azul, Marinka), fincas de café de especialidad, aves exóticas y fresco clima de sierra. El retiro perfecto a 45 min de Santa Marta.",
+          distance: "45 min",
+          image: "https://images.unsplash.com/photo-1448375240586-882707db888b?q=80&w=800&auto=format&fit=crop"
+        },
+        {
+          type: "attractions",
+          name: "Centro Histórico de Santa Marta",
+          desc: "La ciudad colonial más antigua de Suramérica. Plaza de Bolívar, Catedral de Santa Marta (1766), Casa de la Aduana, bares de la calle del Parque de los Novios y el vibrante Mercado Público.",
+          distance: "12 km",
+          image: "https://images.unsplash.com/photo-1558642891-54be180ea339?q=80&w=800&auto=format&fit=crop"
+        },
+        {
           type: "restaurants",
           name: "Ouzo",
-          desc: "Comida mediterránea exquisita con vista al Parque de los Novios en el centro.",
+          desc: "El mejor restaurante mediterráneo de Santa Marta. Pastas artesanales, mariscos frescos y carnes premium con vista al Parque de los Novios. Reserva recomendada.",
           distance: "12 km",
           image: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=800&auto=format&fit=crop"
         },
         {
           type: "restaurants",
           name: "Donde Chucho",
-          desc: "Un clásico de Santa Marta para disfrutar de los mejores mariscos y pescados frescos.",
+          desc: "Un ícono de la gastronomía samaria. Ceviches, cazuelas de mariscos, pescado frito y el mejor arroz de coco de Santa Marta. Ambiente local y auténtico.",
           distance: "5 km",
           image: "https://images.unsplash.com/photo-1544148103-0773bf10d330?q=80&w=800&auto=format&fit=crop"
         },
         {
-          type: "attractions",
-          name: "Centro Histórico",
-          desc: "Calles coloniales, plazas vibrantes, bares y la Catedral más antigua de Colombia.",
+          type: "restaurants",
+          name: "Burukuka",
+          desc: "Gastronomía colombiana contemporánea con ingredientes locales y técnicas modernas. Cocina de autor en el corazón del centro histórico. Uno de los más reconocidos de la ciudad.",
           distance: "12 km",
-          image: "https://images.unsplash.com/photo-1582294154146-55a2ee21bc11?q=80&w=800&auto=format&fit=crop"
+          image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=800&auto=format&fit=crop"
         },
         {
-          type: "attractions",
-          name: "Parque Tayrona",
-          desc: "Reserva natural con selva tropical y algunas de las playas más hermosas del mundo.",
-          distance: "40 km",
-          image: "https://images.unsplash.com/photo-1549487920-5cfa2c3f81ff?q=80&w=800&auto=format&fit=crop"
+          type: "cafes",
+          name: "Cafés de Especialidad – Centro Histórico",
+          desc: "El centro histórico alberga varias cafeterías de especialidad con granos de la Sierra Nevada y Minca. Perfectas para un desayuno o tarde entre libros y arquitectura colonial.",
+          distance: "12 km",
+          image: "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?q=80&w=800&auto=format&fit=crop"
         }
       ]
     },
@@ -172,7 +208,8 @@ export const translations = {
       title: "Servicios Cercanos",
       subtitle: "Contactos útiles para tu estadía",
       taxis: {
-        title: "Taxis Seguros",
+        title: "Taxis Seguros 24/7",
+        subtitle: "Disponibles las 24 horas, los 7 días de la semana",
         items: [
           { name: "Taxicom", phone: "311 423 2323" },
           { name: "Taxis 1A", phone: "(605) 422 7255" }
@@ -181,11 +218,11 @@ export const translations = {
       supermarkets: {
         title: "Supermercados",
         items: [
-          { name: "Carulla Zazué Plaza", desc: "A 5 minutos en taxi. Gran variedad de productos importados y frescos." },
-          { name: "Olímpica Pozos Colorados", desc: "Supermercado completo muy cerca de la zona." }
+          { name: "Carulla – CC Zazué Plaza", desc: "El centro comercial más completo de la zona. A solo 5 minutos en taxi. Supermercado Carulla con amplia variedad de productos frescos, importados y todo lo que necesitas para tu estadía." },
+          { name: "Olímpica Pozos Colorados", desc: "Supermercado completo muy cerca de la zona, perfecto para compras rápidas del día a día." }
         ]
       },
-      airport: "Aeropuerto Int. Simón Bolívar a 5 minutos"
+      airport: "Aeropuerto Int. Simón Bolívar a solo 5 minutos"
     }
   },
   en: {
@@ -197,9 +234,15 @@ export const translations = {
     hero: {
       building: "Edificio Delventto",
       apt: "Tower 1, Apt 1213",
+      floor: "Floor 12 · Pozos Colorados",
       location: "Santa Marta, Colombia • Pozos Colorados",
       welcome: "Welcome to your oceanfront home",
-      qrLabel: "Scan to share this guide"
+      qrLabel: "Scan to share this guide",
+      highlights: [
+        "🏊 Rooftop pool on floor 16",
+        "✈️ 5 min from Airport",
+        "🏖️ 200m from Cabo Tortuga Beach"
+      ]
     },
     manual: {
       title: "House Manual",
@@ -212,8 +255,9 @@ export const translations = {
           content: [
             "Check-in: 3:00 PM",
             "Check-out: 11:00 AM",
-            "Registration at Tower 1 reception is mandatory. Please present a valid ID/Passport.",
-            "The building has strict security protocols for your peace of mind."
+            "Registration at Tower 1 reception is mandatory. Please bring a valid ID or passport.",
+            "The building has strict security protocols for your peace of mind.",
+            "When leaving: please turn off all lights, appliances, and air conditioning."
           ]
         },
         {
@@ -237,12 +281,12 @@ export const translations = {
         },
         {
           id: "ac",
-          icon: "Thermostat",
+          icon: "Wind",
           title: "Air Conditioning",
           content: [
             "Keep all doors and windows completely CLOSED while the AC is running.",
             "The recommended ideal temperature is 24°C (75°F).",
-            "Please turn off all AC units when leaving the apartment to conserve energy."
+            "Please turn off the AC when leaving the apartment."
           ]
         },
         {
@@ -250,13 +294,13 @@ export const translations = {
           icon: "ShieldCheck",
           title: "Apartment Rules",
           content: [
-            "Tap water is NOT drinkable. Please use bottled water for drinking.",
+            "Tap water is NOT drinkable. Please use bottled water.",
             "Strictly NO smoking inside the apartment.",
-            "No parties or loud music allowed (Quiet hours after 10:00 PM).",
-            "Trash: Tie bags securely and place them in the trash chute ('shut') near the elevators.",
-            "Do not sit on beds or indoor furniture with wet clothing.",
-            "Proper use of linens: avoid staining sheets and towels with sunscreen, tanning oils, or hair dye.",
-            "Please shake off beach sand from clothing and shoes before entering.",
+            "No parties or loud music allowed (quiet hours after 10:00 PM).",
+            "Trash: tie bags tightly and place them in the chute near the elevators.",
+            "Do not sit on beds or furniture with wet clothing.",
+            "Proper use of linens: avoid staining sheets and towels with sunscreen, oils, or hair dye.",
+            "Please shake off beach sand before entering the apartment.",
             "After using the gas stove, ensure the knobs are completely turned off.",
             "Any damage or loss of items will result in additional charges."
           ]
@@ -266,12 +310,12 @@ export const translations = {
           icon: "Waves",
           title: "Building Amenities",
           content: [
-            "Panoramic pool on the 16th floor (Open 9:00 AM to 8:00 PM).",
-            "Children's water park.",
-            "Relaxing Jacuzzis.",
-            "Fully equipped gym.",
-            "BBQ zone (requires prior reservation).",
-            "Game room and Sauna."
+            "🏊 Panoramic pool on the 16th Floor (Open 9:00 AM – 8:00 PM) — the best sunset spot in Pozos Colorados.",
+            "🌊 Children's water park.",
+            "🛁 Relaxing jacuzzis.",
+            "💪 Fully equipped gym.",
+            "🔥 BBQ zone (prior reservation required at reception).",
+            "🎮 Game room and Sauna."
           ]
         },
         {
@@ -279,79 +323,108 @@ export const translations = {
           icon: "Droplets",
           title: "Bathroom & Shower",
           content: [
-            "Please DO NOT flush toilet paper, sanitary products, or other foreign objects down the toilet to prevent clogging."
+            "The building has a constant pressure system for a great shower experience.",
+            "Please DO NOT flush toilet paper, sanitary products, or foreign objects down the toilet."
           ]
         },
         {
           id: "kitchen",
           icon: "Utensils",
-          title: "Kitchen",
+          title: "Kitchen & Entertainment",
           content: [
-            "The apartment features a fully equipped kitchen with stove and utensils.",
-            "As a courtesy, please leave utensils and dishes clean before your departure."
-          ]
-        },
-        {
-          id: "entertainment",
-          icon: "Tv",
-          title: "TV & Entertainment",
-          content: [
-            "Cable TV and streaming apps are available on the televisions.",
-            "Remember to log out of your personal accounts (Netflix, Prime, etc.) before leaving."
+            "The apartment has a gas stove and fully equipped kitchen utensils.",
+            "After using the gas stove, make sure the knobs are completely off to prevent leaks.",
+            "Cable TV and streaming apps are available. Remember to log out of your accounts (Netflix, Prime, etc.) before leaving."
           ]
         }
       ]
     },
     guide: {
       title: "Tourist Guide",
-      subtitle: "Discover the best places around",
+      subtitle: "Discover the best of Santa Marta and its surroundings",
       categories: {
         beaches: "Beaches",
         restaurants: "Restaurants",
-        attractions: "Attractions"
+        attractions: "Attractions",
+        cafes: "Cafés"
       },
       places: [
         {
           type: "beaches",
           name: "Cabo Tortuga Beach",
-          desc: "Just 200 meters from the apartment! A beautiful and quiet white sand bay.",
-          distance: "200m",
+          desc: "Just 200 meters from the apartment! A beautiful private white-sand bay with crystal-clear waters. The most peaceful spot in Pozos Colorados.",
+          distance: "200 m",
           image: "https://images.unsplash.com/photo-1596423735880-5c6fa7cc132a?q=80&w=800&auto=format&fit=crop"
         },
         {
           type: "beaches",
           name: "Bello Horizonte",
-          desc: "Extensive beach ideal for sunset walks and water sports.",
+          desc: "Expansive beach with calm waters, ideal for water sports, sunset walks and beachfront restaurants.",
           distance: "2 km",
           image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop"
         },
         {
+          type: "beaches",
+          name: "Bahía Concha – Tayrona Park",
+          desc: "Turquoise bay surrounded by tropical jungle inside Tayrona National Park. One of Colombia's most beautiful beaches, perfect for snorkeling.",
+          distance: "45 km",
+          image: "https://images.unsplash.com/photo-1549487920-5cfa2c3f81ff?q=80&w=800&auto=format&fit=crop"
+        },
+        {
+          type: "beaches",
+          name: "Cabo San Juan – Tayrona Park",
+          desc: "Tayrona's most iconic beach. Leaning palms, hammocks and postcard scenery where the jungle meets the Caribbean. A must-see.",
+          distance: "50 km",
+          image: "https://images.unsplash.com/photo-1598971639058-c94fe7b76dc0?q=80&w=800&auto=format&fit=crop"
+        },
+        {
+          type: "attractions",
+          name: "Tayrona National Park",
+          desc: "A world-class nature reserve where tropical rainforest meets the Caribbean. Hiking, exotic wildlife, pristine beaches, and ancient Tayrona archaeological sites. Colombia's most visited national park.",
+          distance: "40 km",
+          image: "https://images.unsplash.com/photo-1582294154146-55a2ee21bc11?q=80&w=800&auto=format&fit=crop"
+        },
+        {
+          type: "attractions",
+          name: "Minca – Waterfalls & Coffee",
+          desc: "Mountain village at 650m altitude with stunning waterfalls (Pozo Azul, Marinka), specialty coffee farms, exotic bird watching, and cool mountain air. The perfect escape 45 min from Santa Marta.",
+          distance: "45 min",
+          image: "https://images.unsplash.com/photo-1448375240586-882707db888b?q=80&w=800&auto=format&fit=crop"
+        },
+        {
+          type: "attractions",
+          name: "Santa Marta Historic Center",
+          desc: "The oldest colonial city in South America. Plaza de Bolívar, the 1766 Cathedral, Casa de la Aduana, vibrant bar scene at Parque de los Novios, and the lively Public Market.",
+          distance: "12 km",
+          image: "https://images.unsplash.com/photo-1558642891-54be180ea339?q=80&w=800&auto=format&fit=crop"
+        },
+        {
           type: "restaurants",
           name: "Ouzo",
-          desc: "Exquisite Mediterranean food overlooking Parque de los Novios downtown.",
+          desc: "Santa Marta's finest Mediterranean restaurant. Handmade pasta, fresh seafood, and premium meats overlooking Parque de los Novios. Reservations recommended.",
           distance: "12 km",
           image: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=800&auto=format&fit=crop"
         },
         {
           type: "restaurants",
           name: "Donde Chucho",
-          desc: "A Santa Marta classic to enjoy the best fresh seafood and fish.",
+          desc: "A Santa Marta icon. Famous for its ceviches, seafood stews, fried fish, and the best coconut rice in the city. Authentic local atmosphere.",
           distance: "5 km",
           image: "https://images.unsplash.com/photo-1544148103-0773bf10d330?q=80&w=800&auto=format&fit=crop"
         },
         {
-          type: "attractions",
-          name: "Historic Center",
-          desc: "Colonial streets, vibrant squares, bars, and the oldest Cathedral in Colombia.",
+          type: "restaurants",
+          name: "Burukuka",
+          desc: "Contemporary Colombian cuisine with local ingredients and modern techniques. Chef-driven cooking in the heart of the historic center. One of the city's most acclaimed restaurants.",
           distance: "12 km",
-          image: "https://images.unsplash.com/photo-1582294154146-55a2ee21bc11?q=80&w=800&auto=format&fit=crop"
+          image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=800&auto=format&fit=crop"
         },
         {
-          type: "attractions",
-          name: "Tayrona National Park",
-          desc: "Nature reserve with tropical rainforest and some of the most beautiful beaches in the world.",
-          distance: "40 km",
-          image: "https://images.unsplash.com/photo-1549487920-5cfa2c3f81ff?q=80&w=800&auto=format&fit=crop"
+          type: "cafes",
+          name: "Specialty Coffee – Historic Center",
+          desc: "The historic center is home to several specialty coffee shops featuring beans from the Sierra Nevada and Minca. Perfect for breakfast or an afternoon among books and colonial architecture.",
+          distance: "12 km",
+          image: "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?q=80&w=800&auto=format&fit=crop"
         }
       ]
     },
@@ -359,7 +432,8 @@ export const translations = {
       title: "Nearby Services",
       subtitle: "Useful contacts for your stay",
       taxis: {
-        title: "Safe Taxis",
+        title: "Safe Taxis 24/7",
+        subtitle: "Available 24 hours a day, 7 days a week",
         items: [
           { name: "Taxicom", phone: "311 423 2323" },
           { name: "Taxis 1A", phone: "(605) 422 7255" }
@@ -368,11 +442,11 @@ export const translations = {
       supermarkets: {
         title: "Supermarkets",
         items: [
-          { name: "Carulla Zazué Plaza", desc: "5 mins by taxi. Great variety of fresh and imported products." },
-          { name: "Olímpica Pozos Colorados", desc: "Complete supermarket very close to the area." }
+          { name: "Carulla – CC Zazué Plaza", desc: "The most complete shopping center in the area, just 5 minutes by taxi. Carulla supermarket with a wide variety of fresh and imported products — everything you need for your stay." },
+          { name: "Olímpica Pozos Colorados", desc: "Full supermarket very close to the area, perfect for quick everyday purchases." }
         ]
       },
-      airport: "Int. Simón Bolívar Airport 5 mins away"
+      airport: "Int. Simón Bolívar Airport — just 5 minutes away"
     }
   }
 };
