@@ -132,7 +132,7 @@ export function Hero() {
                 <QRCodeSVG
                   value={currentUrl}
                   size={190}
-                  fgColor="#0077b6"
+                  fgColor="#000000"
                   bgColor="#ffffff"
                   level="H"
                   className="w-full h-full"

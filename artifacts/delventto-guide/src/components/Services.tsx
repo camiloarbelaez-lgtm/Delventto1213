@@ -1,6 +1,6 @@
 import { useLanguage } from '@/contexts/LanguageContext';
 import { motion } from 'framer-motion';
-import { Phone, ShoppingCart, Plane } from 'lucide-react';
+import { Phone, ShoppingCart, Plane, Building2 } from 'lucide-react';
 
 export function Services() {
   const { t } = useLanguage();
@@ -55,6 +55,27 @@ export function Services() {
                 <div key={i} className="border-b border-border/50 pb-4 last:border-0 last:pb-0">
                   <h4 className="font-bold text-foreground mb-1">{store.name}</h4>
                   <p className="text-sm text-muted-foreground">{store.desc}</p>
+                </div>
+              ))}
+            </div>
+          </motion.div>
+
+          {/* Malls */}
+          <motion.div 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="bg-card rounded-3xl p-8 border border-border shadow-sm hover:shadow-lg transition-all md:col-span-2"
+          >
+            <div className="w-14 h-14 bg-primary/10 text-primary rounded-2xl flex items-center justify-center mb-6">
+              <Building2 size={28} />
+            </div>
+            <h3 className="text-2xl font-display font-bold mb-6 text-foreground">{t.services.malls.title}</h3>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {t.services.malls.items.map((mall, i) => (
+                <div key={i} className="border-b border-border/50 md:border-none pb-4 last:border-0 last:pb-0 md:pb-0">
+                  <h4 className="font-bold text-foreground mb-1">{mall.name}</h4>
+                  <p className="text-sm text-muted-foreground">{mall.desc}</p>
                 </div>
               ))}
             </div>
