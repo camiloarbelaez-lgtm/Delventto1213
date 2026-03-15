@@ -1,6 +1,6 @@
 import { useLanguage } from '@/contexts/LanguageContext';
 import { motion } from 'framer-motion';
-import { Phone, ShoppingCart, Plane, Building2 } from 'lucide-react';
+import { ShoppingCart, Plane, Building2, Car } from 'lucide-react';
 
 export function Services() {
   const { t } = useLanguage();
@@ -14,33 +14,23 @@ export function Services() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          
-          {/* Taxis */}
-          <motion.div 
+
+          {/* Transport */}
+          <motion.div
             initial={{ opacity: 0, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             className="bg-card rounded-3xl p-8 border border-border shadow-sm hover:shadow-lg transition-all"
           >
             <div className="w-14 h-14 bg-primary/10 text-primary rounded-2xl flex items-center justify-center mb-6">
-              <Phone size={28} />
+              <Car size={28} />
             </div>
-            <h3 className="text-2xl font-display font-bold mb-1 text-foreground">{t.services.taxis.title}</h3>
-            <p className="text-sm text-muted-foreground mb-6">{t.services.taxis.subtitle}</p>
-            <div className="space-y-4">
-              {t.services.taxis.items.map((taxi, i) => (
-                <div key={i} className="flex justify-between items-center p-4 rounded-xl bg-secondary/50">
-                  <span className="font-medium text-foreground">{taxi.name}</span>
-                  <a href={`tel:${taxi.phone.replace(/\D/g,'')}`} className="text-primary font-bold hover:text-accent transition-colors">
-                    {taxi.phone}
-                  </a>
-                </div>
-              ))}
-            </div>
+            <h3 className="text-2xl font-display font-bold mb-4 text-foreground">{t.services.transport.title}</h3>
+            <p className="text-muted-foreground leading-relaxed">{t.services.transport.text}</p>
           </motion.div>
 
           {/* Supermarkets */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, x: 20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
@@ -50,7 +40,7 @@ export function Services() {
               <ShoppingCart size={28} />
             </div>
             <h3 className="text-2xl font-display font-bold mb-6 text-foreground">{t.services.supermarkets.title}</h3>
-            <div className="space-y-6">
+            <div className="space-y-5">
               {t.services.supermarkets.items.map((store, i) => (
                 <div key={i} className="border-b border-border/50 pb-4 last:border-0 last:pb-0">
                   <h4 className="font-bold text-foreground mb-1">{store.name}</h4>
@@ -61,7 +51,7 @@ export function Services() {
           </motion.div>
 
           {/* Malls */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -84,7 +74,7 @@ export function Services() {
         </div>
 
         {/* Airport Banner */}
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
