@@ -157,14 +157,14 @@ export const translations = {
           name: "Playa Blanca",
           desc: "Aguas cristalinas color esmeralda y arena fina cerca de Taganga. Una joya escondida a pocos minutos de Santa Marta, ideal para snorkel y buceo en un entorno natural casi virgen.",
           distance: "15 km",
-          image: "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=800&auto=format&fit=crop"
+          image: "/images/playa-blanca.jpg"
         },
         {
           type: "attractions",
           name: "Parque Nacional Tayrona",
           desc: "Reserva natural de clase mundial. Selva tropical que se funde con el Caribe. Senderismo, fauna exótica, playas vírgenes y sitios arqueológicos Tayrona. El parque más visitado de Colombia.",
           distance: "40 km",
-          image: "https://images.unsplash.com/photo-1448375240586-882707db888b?q=80&w=800&auto=format&fit=crop"
+          image: "/images/parque-tayrona.jpg"
         },
         {
           type: "attractions",
@@ -185,7 +185,7 @@ export const translations = {
           name: "Parque de los Novios",
           desc: "La plaza principal del centro histórico, rodeada de bares, restaurantes y una vibrante vida nocturna. El corazón social y cultural de Santa Marta de noche.",
           distance: "13 km",
-          image: "https://images.unsplash.com/photo-1533105079780-92b9be482077?q=80&w=800&auto=format&fit=crop"
+          image: "/images/parque-novios.jpg"
         },
         {
           type: "attractions",
@@ -206,21 +206,21 @@ export const translations = {
           name: "Taganga",
           desc: "Colorido pueblo de pescadores y meca del buceo. Playas de aguas tranquilas, miradores espectaculares y cursos de buceo certificados entre corales de colores.",
           distance: "16 km",
-          image: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=800&auto=format&fit=crop"
+          image: "/images/taganga.jpg"
         },
         {
           type: "attractions",
           name: "Quinta de San Pedro Alejandrino",
           desc: "Histórica hacienda colonial y jardín botánico donde pasó sus últimos días el Libertador Simón Bolívar. Museo, arte y arquitectura del siglo XVII.",
           distance: "15 km",
-          image: "https://images.unsplash.com/photo-1587502537745-84b19f586dc4?q=80&w=800&auto=format&fit=crop"
+          image: "/images/quinta-san-pedro.jpg"
         },
         {
           type: "attractions",
           name: "Museo del Oro Tairona",
           desc: "Ubicado en la Casa de la Aduana, exhibe fascinantes piezas de orfebrería y cultura de las tribus precolombinas Tayrona. Entrada gratuita.",
           distance: "13 km",
-          image: "https://images.unsplash.com/photo-1566554273541-37a9ca77b91f?q=80&w=800&auto=format&fit=crop"
+          image: "/images/museo-tairona.jpg"
         },
         {
           type: "restaurants",
@@ -241,21 +241,21 @@ export const translations = {
           name: "Serena Tropical Bistro",
           desc: "Bistró de ambiente tropical con platillos frescos e innovadores. Perfecto para disfrutar de una cena relajada con ingredientes locales.",
           distance: "12 km",
-          image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=800&auto=format&fit=crop"
+          image: "/images/serena-bistro.jpg"
         },
         {
           type: "restaurants",
           name: "Shio Asian Kitchen",
           desc: "Exquisita fusión de cocina asiática y sabores locales. Sushis, baos y platos orientales de alta calidad en un ambiente moderno.",
           distance: "12 km",
-          image: "https://images.unsplash.com/photo-1617196034183-421b4040d20d?q=80&w=800&auto=format&fit=crop"
+          image: "/images/shio.jpg"
         },
         {
           type: "restaurants",
           name: "Siete Mares",
           desc: "Especialistas en pescados y mariscos frescos del Caribe. Una experiencia gastronómica que rinde homenaje a los océanos del mundo.",
           distance: "13 km",
-          image: "https://images.unsplash.com/photo-1544148103-0773bf10d330?q=80&w=800&auto=format&fit=crop"
+          image: "/images/siete-mares.jpg"
         },
         {
           type: "restaurants",
@@ -304,7 +304,7 @@ export const translations = {
           name: "Origen Cafe al paso",
           desc: "Café de especialidad para llevar. La mejor opción para disfrutar de granos locales de la Sierra Nevada de Santa Marta.",
           distance: "12 km",
-          image: "https://images.unsplash.com/photo-1521017432531-fbd9da25d436?q=80&w=800&auto=format&fit=crop"
+          image: "/images/origen-cafe.jpg"
         },
         {
           type: "cafes",
@@ -318,7 +318,7 @@ export const translations = {
           name: "Vivolo Cafe",
           desc: "Acogedor café reconocido por su excelente servicio y su completa barra de cafés especiales. Ambiente tranquilo ideal para trabajar o descansar.",
           distance: "14 km",
-          image: "https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=800&auto=format&fit=crop"
+          image: "/images/vivolo-cafe.jpg"
         },
         {
           type: "cafes",
@@ -527,14 +527,14 @@ export const translations = {
           name: "Playa Blanca",
           desc: "Emerald crystal-clear waters and fine sand near Taganga. A hidden gem just minutes from Santa Marta, ideal for snorkeling and diving in an almost untouched natural setting.",
           distance: "15 km",
-          image: "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=800&auto=format&fit=crop"
+          image: "/images/playa-blanca.jpg"
         },
         {
           type: "attractions",
           name: "Tayrona National Park",
           desc: "A world-class nature reserve where tropical rainforest meets the Caribbean. Hiking, exotic wildlife, pristine beaches, and ancient Tayrona archaeological sites. Colombia's most visited national park.",
           distance: "40 km",
-          image: "https://images.unsplash.com/photo-1448375240586-882707db888b?q=80&w=800&auto=format&fit=crop"
+          image: "/images/parque-tayrona.jpg"
         },
         {
           type: "attractions",
@@ -555,7 +555,7 @@ export const translations = {
           name: "Parque de los Novios",
           desc: "Santa Marta's main social square, surrounded by bars, restaurants and a vibrant nightlife. The heart of the city's social and cultural scene after sunset.",
           distance: "13 km",
-          image: "https://images.unsplash.com/photo-1533105079780-92b9be482077?q=80&w=800&auto=format&fit=crop"
+          image: "/images/parque-novios.jpg"
         },
         {
           type: "attractions",
@@ -576,21 +576,21 @@ export const translations = {
           name: "Taganga",
           desc: "Colorful fishing village and diving mecca. Calm beaches, spectacular viewpoints, and certified scuba diving courses among colorful coral reefs.",
           distance: "16 km",
-          image: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=800&auto=format&fit=crop"
+          image: "/images/taganga.jpg"
         },
         {
           type: "attractions",
           name: "Quinta de San Pedro Alejandrino",
           desc: "Historic colonial hacienda and botanical garden where Simón Bolívar spent his final days. Museum, art, and 17th-century architecture surrounded by lush gardens.",
           distance: "15 km",
-          image: "https://images.unsplash.com/photo-1587502537745-84b19f586dc4?q=80&w=800&auto=format&fit=crop"
+          image: "/images/quinta-san-pedro.jpg"
         },
         {
           type: "attractions",
           name: "Tairona Gold Museum",
           desc: "Located in the Casa de la Aduana, it showcases fascinating gold pieces and pre-Columbian Tairona culture. Free admission.",
           distance: "13 km",
-          image: "https://images.unsplash.com/photo-1566554273541-37a9ca77b91f?q=80&w=800&auto=format&fit=crop"
+          image: "/images/museo-tairona.jpg"
         },
         {
           type: "restaurants",
@@ -611,21 +611,21 @@ export const translations = {
           name: "Serena Tropical Bistro",
           desc: "Tropical-atmosphere bistro with fresh, innovative dishes. Perfect for a relaxed dinner with local ingredients and creative presentations.",
           distance: "12 km",
-          image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=800&auto=format&fit=crop"
+          image: "/images/serena-bistro.jpg"
         },
         {
           type: "restaurants",
           name: "Shio Asian Kitchen",
           desc: "Exquisite fusion of Asian cuisine and local flavors. High-quality sushi, baos, and oriental dishes in a modern, stylish setting.",
           distance: "12 km",
-          image: "https://images.unsplash.com/photo-1617196034183-421b4040d20d?q=80&w=800&auto=format&fit=crop"
+          image: "/images/shio.jpg"
         },
         {
           type: "restaurants",
           name: "Siete Mares",
           desc: "Specialists in fresh Caribbean fish and seafood. A gastronomic experience that pays homage to the seven seas in every bite.",
           distance: "13 km",
-          image: "https://images.unsplash.com/photo-1544148103-0773bf10d330?q=80&w=800&auto=format&fit=crop"
+          image: "/images/siete-mares.jpg"
         },
         {
           type: "restaurants",
@@ -674,7 +674,7 @@ export const translations = {
           name: "Origen Cafe al paso",
           desc: "Specialty coffee to go. The best option to enjoy single-origin beans from the Sierra Nevada de Santa Marta.",
           distance: "12 km",
-          image: "https://images.unsplash.com/photo-1521017432531-fbd9da25d436?q=80&w=800&auto=format&fit=crop"
+          image: "/images/origen-cafe.jpg"
         },
         {
           type: "cafes",
@@ -688,7 +688,7 @@ export const translations = {
           name: "Vivolo Cafe",
           desc: "Cozy café known for its excellent service and complete specialty coffee bar. A quiet atmosphere ideal for working or unwinding.",
           distance: "14 km",
-          image: "https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=800&auto=format&fit=crop"
+          image: "/images/vivolo-cafe.jpg"
         },
         {
           type: "cafes",
