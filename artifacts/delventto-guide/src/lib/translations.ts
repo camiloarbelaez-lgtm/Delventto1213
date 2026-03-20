@@ -129,28 +129,28 @@ export const translations = {
           name: "Playa Cabo Tortuga",
           desc: "¡A solo 200 metros del apartamento! Una hermosa bahía privada de arena blanca y aguas cristalinas. El rincón más tranquilo de Pozos Colorados.",
           distance: "200 m",
-          image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=800&auto=format&fit=crop"
+          image: "/images/cabo-tortuga.jpg"
         },
         {
           type: "beaches",
           name: "Bello Horizonte",
           desc: "Extensa playa de aguas calmadas, ideal para deportes acuáticos, caminatas al atardecer y restaurantes frente al mar.",
           distance: "2 km",
-          image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop"
+          image: "/images/bello-horizonte.jpg"
         },
         {
           type: "beaches",
           name: "Bahía Concha – Parque Tayrona",
           desc: "Bahía de aguas turquesa rodeada de selva tropical dentro del Parque Tayrona. Una de las playas más hermosas de Colombia, perfecta para snorkel.",
           distance: "45 km",
-          image: "https://images.unsplash.com/photo-1559827260-dc66d52bef19?q=80&w=800&auto=format&fit=crop"
+          image: "/images/bahia-concha.jpg"
         },
         {
           type: "beaches",
           name: "Cabo San Juan – Parque Tayrona",
           desc: "La playa más icónica del Parque Tayrona. Palmeras inclinadas, hamacas y paisajes de postal entre la selva y el Caribe. Imprescindible.",
           distance: "50 km",
-          image: "https://images.unsplash.com/photo-1566438480900-0609be27a4be?q=80&w=800&auto=format&fit=crop"
+          image: "/images/cabo-san-juan.jpg"
         },
         {
           type: "beaches",
@@ -171,14 +171,14 @@ export const translations = {
           name: "Minca – Cascadas y Café",
           desc: "Pueblo de montaña a 650 m sobre el nivel del mar. Cascadas (Pozo Azul, Marinka), fincas de café de especialidad, aves exóticas y fresco clima de sierra. El retiro perfecto a 45 min de Santa Marta.",
           distance: "45 min",
-          image: "https://images.unsplash.com/photo-1433086966358-54859d0ed716?q=80&w=800&auto=format&fit=crop"
+          image: "/images/minca.jpg"
         },
         {
           type: "attractions",
           name: "Centro Histórico de Santa Marta",
           desc: "La ciudad colonial más antigua de Suramérica. Plaza de Bolívar, Catedral de Santa Marta (1766), Casa de la Aduana, bares de la calle del Parque de los Novios y el vibrante Mercado Público.",
           distance: "12 km",
-          image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=800&auto=format&fit=crop"
+          image: "/images/centro-historico.jpg"
         },
         {
           type: "attractions",
@@ -192,14 +192,14 @@ export const translations = {
           name: "Bahía de Santa Marta",
           desc: "El malecón de la ciudad, ideal para caminar al atardecer y disfrutar de la brisa marina, veleros y la vista al Morro de Santa Marta.",
           distance: "12 km",
-          image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop"
+          image: "/images/bahia-sta-marta.webp"
         },
         {
           type: "attractions",
           name: "Acuario Mundo Marino",
           desc: "Acuario en El Rodadero que exhibe la riqueza de la vida marina local. Ideal para visitar en familia con delfines, tiburones y especies tropicales.",
           distance: "4 km",
-          image: "https://images.unsplash.com/photo-1544551763-77ef2d0ca2e1?q=80&w=800&auto=format&fit=crop"
+          image: "/images/acuario.jpg"
         },
         {
           type: "attractions",
@@ -227,14 +227,14 @@ export const translations = {
           name: "Guasimo",
           desc: "Cocina tradicional del Caribe colombiano con técnicas modernas. Sabores auténticos en un ambiente acogedor en el centro de Santa Marta.",
           distance: "14 km",
-          image: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=800&auto=format&fit=crop"
+          image: "/images/guasimo.jpg"
         },
         {
           type: "restaurants",
           name: "Donde Chucho Gourmet",
           desc: "Versión exclusiva del clásico restaurante de mariscos. Alta cocina y los mejores frutos del mar en una propuesta gourmet inigualable.",
           distance: "13 km",
-          image: "https://images.unsplash.com/photo-1619855544858-54d9dd0de8ea?q=80&w=800&auto=format&fit=crop"
+          image: "/images/donde-chucho.jpg"
         },
         {
           type: "restaurants",
@@ -262,42 +262,42 @@ export const translations = {
           name: "Buffalo Grill Santa Marta",
           desc: "Cortes de carne premium a la parrilla. El lugar ideal para los amantes de la buena carne en un ambiente familiar y acogedor.",
           distance: "14 km",
-          image: "https://images.unsplash.com/photo-1544025162-d76538b95749?q=80&w=800&auto=format&fit=crop"
+          image: "/images/buffalo-grill.webp"
         },
         {
           type: "restaurants",
           name: "Mompox Café & Bistro",
           desc: "Encantador café y bistró en el centro histórico, inspirado en la arquitectura colonial. Excelente café de origen, repostería artesanal y almuerzos.",
           distance: "13 km",
-          image: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=800&auto=format&fit=crop"
+          image: "/images/mompox-cafe.jpg"
         },
         {
           type: "restaurants",
           name: "Agua de Rio Cafe Bistro",
           desc: "Un oasis de naturaleza y tranquilidad. Ofrece comida saludable, postres deliciosos y cafés de origen en un ambiente bohemio único.",
           distance: "13 km",
-          image: "https://images.unsplash.com/photo-1445116572327-3f0f26d0e5c4?q=80&w=800&auto=format&fit=crop"
+          image: "/images/agua-de-rio.jpg"
         },
         {
           type: "restaurants",
           name: "La Muzzería",
           desc: "Auténtica pizza al estilo italiano con masa fina y crujiente. Ingredientes frescos y recetas tradicionales en el corazón de la ciudad.",
           distance: "13 km",
-          image: "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?q=80&w=800&auto=format&fit=crop"
+          image: "/images/la-muzzeria.jpg"
         },
         {
           type: "restaurants",
           name: "Cinto cocina de playa",
           desc: "Cocina de playa con un toque sofisticado. Mariscos frescos, ceviches y cocteles frente al atardecer samario en ambiente relajado.",
           distance: "12 km",
-          image: "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?q=80&w=800&auto=format&fit=crop"
+          image: "/images/cinto.jpg"
         },
         {
           type: "cafes",
           name: "Massimo Caffe",
           desc: "Auténtico café al estilo italiano. Expresos perfectos, cappuccinos y una exquisita selección de pastelería artesanal importada.",
           distance: "13 km",
-          image: "https://images.unsplash.com/photo-1445116518145-8ceac4f53589?q=80&w=800&auto=format&fit=crop"
+          image: "/images/massimo-cafe.jpg"
         },
         {
           type: "cafes",
@@ -311,7 +311,7 @@ export const translations = {
           name: "Ikaro Cafe",
           desc: "Cafetería y restaurante con propuesta vegetariana y saludable. Espacio bohemio con café de origen, jugos naturales y delicias nutritivas.",
           distance: "13 km",
-          image: "https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=800&auto=format&fit=crop"
+          image: "/images/ikaro-cafe.jpg"
         },
         {
           type: "cafes",
@@ -325,21 +325,21 @@ export const translations = {
           name: "Gnam Dolce",
           desc: "Pastelería y café de inspiración italiana. Postres artesanales irresistibles, croissants y bebidas calientes de primer nivel.",
           distance: "13 km",
-          image: "https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=800&auto=format&fit=crop"
+          image: "/images/gnam-dolce.jpg"
         },
         {
           type: "cafes",
           name: "Lulo Café Bar",
           desc: "La combinación perfecta entre cafetería de día y bar animado de noche. Excelente ambiente en el Parque de los Novios del centro histórico.",
           distance: "13 km",
-          image: "https://images.unsplash.com/photo-1566417713940-fe7c737a9ef2?q=80&w=800&auto=format&fit=crop"
+          image: "/images/lulo-cafe-bar.jpg"
         },
         {
           type: "cafes",
           name: "MATTA Café Santa Marta",
           desc: "Café de especialidad enfocado en resaltar los mejores sabores de la región caribe. Diseño moderno, minimalista y muy instagrameable.",
           distance: "12 km",
-          image: "https://images.unsplash.com/photo-1525648199074-bea69168f121?q=80&w=800&auto=format&fit=crop"
+          image: "/images/matta-cafe.jpg"
         }
       ]
     },
@@ -499,28 +499,28 @@ export const translations = {
           name: "Cabo Tortuga Beach",
           desc: "Just 200 meters from the apartment! A beautiful private white-sand bay with crystal-clear waters. The most peaceful spot in Pozos Colorados.",
           distance: "200 m",
-          image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=800&auto=format&fit=crop"
+          image: "/images/cabo-tortuga.jpg"
         },
         {
           type: "beaches",
           name: "Bello Horizonte",
           desc: "Expansive beach with calm waters, ideal for water sports, sunset walks and beachfront restaurants.",
           distance: "2 km",
-          image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop"
+          image: "/images/bello-horizonte.jpg"
         },
         {
           type: "beaches",
           name: "Bahía Concha – Tayrona Park",
           desc: "Turquoise bay surrounded by tropical jungle inside Tayrona National Park. One of Colombia's most beautiful beaches, perfect for snorkeling.",
           distance: "45 km",
-          image: "https://images.unsplash.com/photo-1559827260-dc66d52bef19?q=80&w=800&auto=format&fit=crop"
+          image: "/images/bahia-concha.jpg"
         },
         {
           type: "beaches",
           name: "Cabo San Juan – Tayrona Park",
           desc: "Tayrona's most iconic beach. Leaning palms, hammocks and postcard scenery where the jungle meets the Caribbean. A must-see.",
           distance: "50 km",
-          image: "https://images.unsplash.com/photo-1566438480900-0609be27a4be?q=80&w=800&auto=format&fit=crop"
+          image: "/images/cabo-san-juan.jpg"
         },
         {
           type: "beaches",
@@ -541,14 +541,14 @@ export const translations = {
           name: "Minca – Waterfalls & Coffee",
           desc: "Mountain village at 650m altitude with stunning waterfalls (Pozo Azul, Marinka), specialty coffee farms, exotic bird watching, and cool mountain air. The perfect escape 45 min from Santa Marta.",
           distance: "45 min",
-          image: "https://images.unsplash.com/photo-1433086966358-54859d0ed716?q=80&w=800&auto=format&fit=crop"
+          image: "/images/minca.jpg"
         },
         {
           type: "attractions",
           name: "Santa Marta Historic Center",
           desc: "The oldest colonial city in South America. Plaza de Bolívar, the 1766 Cathedral, Casa de la Aduana, vibrant bar scene at Parque de los Novios, and the lively Public Market.",
           distance: "12 km",
-          image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=800&auto=format&fit=crop"
+          image: "/images/centro-historico.jpg"
         },
         {
           type: "attractions",
@@ -562,14 +562,14 @@ export const translations = {
           name: "Bahía de Santa Marta",
           desc: "The city's scenic waterfront, perfect for sunset walks enjoying the sea breeze, sailboats and views of the iconic Morro de Santa Marta.",
           distance: "12 km",
-          image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop"
+          image: "/images/bahia-sta-marta.webp"
         },
         {
           type: "attractions",
           name: "Mundo Marino Aquarium",
           desc: "Family-friendly aquarium in El Rodadero showcasing the rich marine life of the Colombian Caribbean, including dolphins, sharks, and tropical species.",
           distance: "4 km",
-          image: "https://images.unsplash.com/photo-1544551763-77ef2d0ca2e1?q=80&w=800&auto=format&fit=crop"
+          image: "/images/acuario.jpg"
         },
         {
           type: "attractions",
@@ -597,14 +597,14 @@ export const translations = {
           name: "Guasimo",
           desc: "Traditional Colombian Caribbean cuisine with modern techniques. Authentic flavors in a cozy setting in the heart of Santa Marta.",
           distance: "14 km",
-          image: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=800&auto=format&fit=crop"
+          image: "/images/guasimo.jpg"
         },
         {
           type: "restaurants",
           name: "Donde Chucho Gourmet",
           desc: "The upscale version of the classic seafood institution. Fine dining with the best fruits of the sea in an unmatched gourmet experience.",
           distance: "13 km",
-          image: "https://images.unsplash.com/photo-1619855544858-54d9dd0de8ea?q=80&w=800&auto=format&fit=crop"
+          image: "/images/donde-chucho.jpg"
         },
         {
           type: "restaurants",
@@ -632,42 +632,42 @@ export const translations = {
           name: "Buffalo Grill Santa Marta",
           desc: "Premium grilled cuts of meat cooked to perfection. The ideal spot for meat lovers in a warm, family-friendly atmosphere.",
           distance: "14 km",
-          image: "https://images.unsplash.com/photo-1544025162-d76538b95749?q=80&w=800&auto=format&fit=crop"
+          image: "/images/buffalo-grill.webp"
         },
         {
           type: "restaurants",
           name: "Mompox Café & Bistro",
           desc: "Charming café and bistro in the historic center inspired by colonial architecture. Excellent origin coffee, artisan pastries, and hearty lunches.",
           distance: "13 km",
-          image: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=800&auto=format&fit=crop"
+          image: "/images/mompox-cafe.jpg"
         },
         {
           type: "restaurants",
           name: "Agua de Rio Cafe Bistro",
           desc: "A nature-inspired oasis of calm. Healthy food, delicious desserts, and origin coffees in a one-of-a-kind bohemian setting.",
           distance: "13 km",
-          image: "https://images.unsplash.com/photo-1445116572327-3f0f26d0e5c4?q=80&w=800&auto=format&fit=crop"
+          image: "/images/agua-de-rio.jpg"
         },
         {
           type: "restaurants",
           name: "La Muzzería",
           desc: "Authentic Italian-style thin-crust pizza with fresh ingredients and traditional recipes in the heart of the city.",
           distance: "13 km",
-          image: "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?q=80&w=800&auto=format&fit=crop"
+          image: "/images/la-muzzeria.jpg"
         },
         {
           type: "restaurants",
           name: "Cinto cocina de playa",
           desc: "Sophisticated beach cooking. Fresh ceviche, seafood, and cocktails with a front-row view of the Santa Marta sunset.",
           distance: "12 km",
-          image: "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?q=80&w=800&auto=format&fit=crop"
+          image: "/images/cinto.jpg"
         },
         {
           type: "cafes",
           name: "Massimo Caffe",
           desc: "Authentic Italian-style coffee bar. Perfect espressos, cappuccinos, and an exquisite selection of imported artisan pastries.",
           distance: "13 km",
-          image: "https://images.unsplash.com/photo-1445116518145-8ceac4f53589?q=80&w=800&auto=format&fit=crop"
+          image: "/images/massimo-cafe.jpg"
         },
         {
           type: "cafes",
@@ -681,7 +681,7 @@ export const translations = {
           name: "Ikaro Cafe",
           desc: "Café and vegetarian restaurant with a healthy, wholesome menu. Bohemian space with origin coffee, fresh juices, and nutritious delights.",
           distance: "13 km",
-          image: "https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=800&auto=format&fit=crop"
+          image: "/images/ikaro-cafe.jpg"
         },
         {
           type: "cafes",
@@ -695,21 +695,21 @@ export const translations = {
           name: "Gnam Dolce",
           desc: "Italian-inspired pastry café. Irresistible artisan desserts, freshly baked croissants, and premium hot beverages to start your day right.",
           distance: "13 km",
-          image: "https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=800&auto=format&fit=crop"
+          image: "/images/gnam-dolce.jpg"
         },
         {
           type: "cafes",
           name: "Lulo Café Bar",
           desc: "The perfect blend of daytime café and lively evening bar. Great atmosphere at Parque de los Novios in the historic center.",
           distance: "13 km",
-          image: "https://images.unsplash.com/photo-1566417713940-fe7c737a9ef2?q=80&w=800&auto=format&fit=crop"
+          image: "/images/lulo-cafe-bar.jpg"
         },
         {
           type: "cafes",
           name: "MATTA Café Santa Marta",
           desc: "Specialty café focused on highlighting the best flavors of the Caribbean region. Modern, minimalist design in a very photogenic setting.",
           distance: "12 km",
-          image: "https://images.unsplash.com/photo-1525648199074-bea69168f121?q=80&w=800&auto=format&fit=crop"
+          image: "/images/matta-cafe.jpg"
         }
       ]
     },
