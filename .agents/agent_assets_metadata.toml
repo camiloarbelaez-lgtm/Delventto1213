@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "38Fahipel6lLHiuMbEm8O"
+uri = "file://proyecto.tar.gz"
+type = "unspecified"
+title = "Proyecto Delventto (descargar)"
